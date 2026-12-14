@@ -784,7 +784,12 @@
 ### 🧊 3D & CAD
 
 > Generating 3D models and CAD programs.
-
+- **ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling.**  
+  _Xinge Peng, Zhen Fang, Ruibing Wang, Yongxuan Lv, Haodong Li, Guohui Zhang, Xiaoxiao Ma, Yiting Lu, et al._ arXiv 2026/10.
+  [![Paper](https://img.shields.io/badge/Paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.15166)
+[![Website](https://img.shields.io/badge/ExeWorldBench-blue?style=for-the-badge)](https://helen1p.github.io/ExeWorldBench/)
+  [![Benchmark](https://img.shields.io/badge/Benchmark-F4A261?style=for-the-badge)](https://huggingface.co/datasets/HelenPeng/ExeWorldBench)
+  
 - **3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code.**  
   _Yipeng Gao, Lei Shu, Genzhi Ye, Xi Xiong, Ameesh Makadia, Meiqi Guo, Laurent Itti, Jindong Chen._ arXiv 2026/05.  
   [![Paper](https://img.shields.io/badge/Paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.01057) ![Benchmark](https://img.shields.io/badge/Benchmark-F4A261?style=for-the-badge)
